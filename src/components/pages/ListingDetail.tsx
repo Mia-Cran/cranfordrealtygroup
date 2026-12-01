@@ -8,7 +8,7 @@ import { MortgageCalculator } from "@/components/MortgageCalculator";
 import { SoldBanner } from "@/components/SoldBanner";
 import { useLanguage } from "@/components/LanguageProvider";
 import { isRentalHome, type Listing } from "@/content/listings";
-import { formatListingPrice, formatNumber, formatPrice } from "@/lib/format";
+import { formatListingPrice, formatNumber, formatPrice, isUnderContract } from "@/lib/format";
 import { site } from "@/content/site";
 
 export function ListingDetail({ listing }: { listing: Listing }) {
@@ -86,7 +86,7 @@ export function ListingDetail({ listing }: { listing: Listing }) {
           <p className="mt-2 text-lg text-ink-muted">
             {listing.city}, {listing.state} {listing.zip}
           </p>
-          {listing.alert ? (
+          {listing.alert && !isUnderContract(listing) ? (
             <div
               role="status"
               className="mt-6 rounded-2xl border border-gold bg-gold/20 px-4 py-3 text-sm font-semibold text-navy"

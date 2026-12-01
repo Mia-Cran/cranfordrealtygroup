@@ -74,7 +74,7 @@ export function HomesSlideshow({
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold">
               Cranford Realty Group
             </p>
-            {listing.alert ? (
+            {listing.alert && !isUnderContract(listing) ? (
               <p
                 role="status"
                 className="mt-4 inline-flex max-w-full rounded-full border border-gold bg-gold px-4 py-2 text-xs font-semibold uppercase tracking-wide text-navy"
