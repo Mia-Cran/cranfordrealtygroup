@@ -34,7 +34,7 @@ export function Header() {
           />
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-0.5 xl:flex">
           {nav.map((item) => {
             const active =
               item.href === "/"
@@ -44,7 +44,7 @@ export function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`rounded-full px-3 py-2 text-sm tracking-wide transition ${
+                className={`whitespace-nowrap rounded-full px-2.5 py-2 text-sm tracking-wide transition ${
                   active
                     ? "bg-white/10 text-white"
                     : "text-white/80 hover:bg-white/5 hover:text-white"
@@ -75,13 +75,13 @@ export function Header() {
           </div>
           <a
             href={phone.href}
-            className="hidden rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy gold-glow transition hover:bg-gold-light sm:inline-flex"
+            className="hidden whitespace-nowrap rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy gold-glow transition hover:bg-gold-light sm:inline-flex"
           >
             {t.common.callNow}
           </a>
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 xl:hidden"
             onClick={() => setOpen((value) => !value)}
             aria-expanded={open}
             aria-label="Menu"
@@ -99,7 +99,7 @@ export function Header() {
       </div>
 
       {open ? (
-        <div className="border-t border-white/10 bg-navy px-4 py-4 lg:hidden">
+        <div className="border-t border-white/10 bg-navy px-4 py-4 xl:hidden">
           <nav className="grid gap-1">
             {nav.map((item) => (
               <Link
