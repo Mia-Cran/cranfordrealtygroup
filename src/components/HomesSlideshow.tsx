@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import type { Listing } from "@/content/listings";
-import { formatNumber, formatPrice } from "@/lib/format";
+import { formatNumber, formatPrice, isUnderContract } from "@/lib/format";
 
 export function HomesSlideshow({
   listings,
@@ -85,7 +85,7 @@ export function HomesSlideshow({
               </p>
             ) : null}
             <p className="mt-4 font-serif text-4xl text-gold sm:text-5xl">
-              {listing.price ? formatPrice(listing.price) : t.common.comingSoon}
+              {listing.price ? formatPrice(listing.price) : isUnderContract(listing) ? t.common.underContract : t.common.comingSoon}
               {listing.originalPrice ? (
                 <span className="ml-3 text-2xl text-white/55 line-through">
                   {formatPrice(listing.originalPrice)}

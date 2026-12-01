@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useLanguage } from "@/components/LanguageProvider";
 import type { Listing } from "@/content/listings";
 import { SoldBanner } from "@/components/SoldBanner";
-import { formatListingPrice, formatNumber, formatPrice } from "@/lib/format";
+import { formatListingPrice, formatNumber, formatPrice, isUnderContract } from "@/lib/format";
 
 export function ListingCard({ listing }: { listing: Listing }) {
   const { t, locale } = useLanguage();
@@ -44,7 +44,9 @@ export function ListingCard({ listing }: { listing: Listing }) {
               ? locale === "es"
                 ? "Precio reducido"
                 : "Price reduced"
-              : t.common.comingSoon}
+              : isUnderContract(listing)
+                ? t.common.underContract
+                : t.common.comingSoon}
           </span>
         ) : null}
         <span className="absolute inset-x-0 bottom-4 mx-auto w-fit rounded-full bg-gold px-4 py-2 text-xs font-semibold text-navy opacity-0 shadow-lg transition group-hover:opacity-100">
