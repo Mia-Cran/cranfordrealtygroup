@@ -18,6 +18,8 @@ export type Listing = {
   acres?: number;
   yearBuilt?: number;
   mls?: string;
+  /** Public Flex MLS share link (opens the full MLS listing) */
+  flexUrl?: string;
   image: string;
   photos?: string[];
   summary: string;

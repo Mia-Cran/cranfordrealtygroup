@@ -127,6 +127,16 @@ export function ListingDetail({ listing }: { listing: Listing }) {
               {t.listing.mls} #{listing.mls}
             </p>
           ) : null}
+          {listing.flexUrl ? (
+            <a
+              href={listing.flexUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex rounded-full border border-navy/30 px-5 py-2.5 text-sm font-semibold text-navy hover:bg-navy hover:text-white"
+            >
+              {t.listing.flex}
+            </a>
+          ) : null}
         </div>
         <div className="rounded-3xl bg-white p-6 ring-1 ring-navy/10 sm:p-8">
           <h2 className="font-serif text-3xl text-navy">{t.listing.next}</h2>

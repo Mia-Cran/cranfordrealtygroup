@@ -33,6 +33,7 @@ function cleanListing(draft: Draft): Listing {
     yearBuilt: draft.yearBuilt ? Number(draft.yearBuilt) : undefined,
     mls: draft.mls || undefined,
     applyUrl: draft.applyUrl?.trim() || undefined,
+    flexUrl: draft.flexUrl?.trim() || undefined,
     summaryEs: draft.summaryEs || draft.summary,
   };
 }
@@ -329,6 +330,11 @@ export function AdminPage() {
             label="MLS number"
             value={draft.mls || ""}
             onChange={(mls) => setDraft((current) => ({ ...current, mls }))}
+          />
+          <Field
+            label="Flex MLS link (optional)"
+            value={draft.flexUrl || ""}
+            onChange={(flexUrl) => setDraft((current) => ({ ...current, flexUrl }))}
           />
           <Field
             label="Year built"

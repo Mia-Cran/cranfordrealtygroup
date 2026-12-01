@@ -298,6 +298,7 @@ export const copy = {
       nextBody:
         "Call or send a note. We'll confirm if it's still available, share the latest photos, and set a showing.",
       mls: "MLS",
+      flex: "View full listing on Flex MLS",
       photoNote:
         "Ask us for the current listing photos and a showing time. We'll send them the same day when we can.",
     },
@@ -773,6 +774,7 @@ export const copy = {
       nextBody:
         "Llame o envíe una nota. Confirmamos si sigue disponible, compartimos las fotos más recientes y agendamos una visita.",
       mls: "MLS",
+      flex: "Ver el anuncio completo en Flex MLS",
       photoNote:
         "Pídanos las fotos actuales y un horario de visita. Las enviamos el mismo día cuando es posible.",
     },
