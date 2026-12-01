@@ -28,73 +28,10 @@
       "/rentals/ingleside-2109/14.jpg",
       "/rentals/ingleside-2109/15.jpg"
     ],
-    "alert": "New duplex listing coming soon!!",
-    "alertEs": "¡¡Nuevo dúplex a la venta muy pronto!!",
-    "summary": "Duplex in Macon's Vineville area coming to market soon. Two units: a 4 bedroom, 2 bath and a 1 bedroom, 1 bath. Call us for details before it's listed.",
-    "summaryEs": "Dúplex en el área de Vineville en Macon que saldrá a la venta pronto. Dos unidades: una de 4 recámaras y 2 baños, y otra de 1 recámara y 1 baño. Llámenos para más detalles antes de que se publique."
-  },
-  {
-    "slug": "2109-ingleside-ave-macon",
-    "status": "rental",
-    "type": "multi-family",
-    "address": "2109 Ingleside Ave",
-    "city": "Macon",
-    "state": "GA",
-    "zip": "31204",
-    "price": 1600,
-    "beds": 4,
-    "baths": 2,
-    "sqft": 1300,
-    "yearBuilt": 1959,
-    "image": "/rentals/ingleside-2109/01.jpg",
-    "photos": [
-      "/rentals/ingleside-2109/01.jpg",
-      "/rentals/ingleside-2109/02.jpg",
-      "/rentals/ingleside-2109/03.jpg",
-      "/rentals/ingleside-2109/04.jpg",
-      "/rentals/ingleside-2109/05.jpg",
-      "/rentals/ingleside-2109/06.jpg",
-      "/rentals/ingleside-2109/07.jpg",
-      "/rentals/ingleside-2109/08.jpg",
-      "/rentals/ingleside-2109/09.jpg",
-      "/rentals/ingleside-2109/10.jpg",
-      "/rentals/ingleside-2109/11.jpg",
-      "/rentals/ingleside-2109/12.jpg",
-      "/rentals/ingleside-2109/13.jpg",
-      "/rentals/ingleside-2109/14.jpg",
-      "/rentals/ingleside-2109/15.jpg"
-    ],
-    "applyUrl": "https://tenant.rentredi.com/getStarted/application/AGG121",
-    "summary": "Move-in ready 4 bedroom, 2 full bath duplex unit in Macon's Vineville area. Open living/dining combo, refrigerator, washer & dryer included, plus a basement for storage, a home office or flex space. Pet friendly ($300 one-time, non-refundable pet fee). Service animal: fee waived. Emotional support animal: 50 with a letter from a mental health professional explaining why it is needed. 12-month lease. Tenant pays power, water and gas (estimated about $150, $90 and $70 a month; estimates only, actual bills vary). Apply online or call Maria.",
-    "summaryEs": "Unidad dúplex de 4 recámaras y 2 baños completos en el área de Vineville en Macon. Sala/comedor abierto, refrigerador, lavadora y secadora incluidos, y sótano para almacenamiento, oficina o espacio flexible. Se aceptan mascotas (cuota única de $300, no reembolsable). Animal de servicio: sin cuota. Animal de apoyo emocional: 50 con una carta de un profesional de salud mental que explique por qué lo necesita. Contrato de 12 meses. El inquilino paga luz, agua y gas (aprox. $150, $90 y $70 al mes; solo estimados). Solicite en línea o llame a Maria."
-  },
-  {
-    "slug": "2107-ingleside-ave-macon",
-    "status": "rental",
-    "type": "multi-family",
-    "address": "2107 Ingleside Ave",
-    "city": "Macon",
-    "state": "GA",
-    "zip": "31204",
-    "price": 850,
-    "beds": 1,
-    "baths": 1,
-    "sqft": 750,
-    "yearBuilt": 1959,
-    "image": "/rentals/ingleside-2107/01.jpg",
-    "photos": [
-      "/rentals/ingleside-2107/01.jpg",
-      "/rentals/ingleside-2107-update/01-living.jpg",
-      "/rentals/ingleside-2107-update/02-kitchen.jpg",
-      "/rentals/ingleside-2107-update/03-laundry.jpg",
-      "/rentals/ingleside-2107-update/04-bedroom.jpg",
-      "/rentals/ingleside-2107-update/05-bath.jpg",
-      "/rentals/ingleside-2107-update/06-bath.jpg",
-      "/rentals/ingleside-2107/09.jpg"
-    ],
-    "applyUrl": "https://tenant.rentredi.com/getStarted/application/NDE623",
-    "summary": "Freshly updated 1 bedroom, 1 bath duplex unit in Macon's Vineville area with brand-new flooring and fresh paint throughout. Refrigerator, washer & dryer included. Pet friendly ($300 one-time, non-refundable pet fee). Service animal: fee waived. Emotional support animal: , non-refundable50 with a letter from a mental health professional explaining why it is needed. 12-month lease. Tenant pays power, water/sewer and gas. Apply online or call Maria.",
-    "summaryEs": "Unidad dúplex de 1 recámara y 1 baño recién renovada en el área de Vineville en Macon, con piso nuevo y pintura fresca. Refrigerador, lavadora y secadora incluidos. Se aceptan mascotas (cuota única de $300, no reembolsable). Animal de servicio: sin cuota. Animal de apoyo emocional: , no reembolsable50 con una carta de un profesional de salud mental que explique por qué lo necesita. Contrato de 12 meses. El inquilino paga luz, agua/alcantarillado y gas. Solicite en línea o llame a Maria."
+    "alert": "Under Contract",
+    "alertEs": "Bajo contrato",
+    "summary": "Under contract: duplex in Macon's Vineville area with two units, a 4 bedroom, 2 bath and a 1 bedroom, 1 bath. Thinking of selling your property? Call us.",
+    "summaryEs": "Bajo contrato: dúplex en el área de Vineville en Macon con dos unidades, una de 4 recámaras y 2 baños, y otra de 1 recámara y 1 baño. ¿Piensa vender su propiedad? Llámenos."
   },
   {
     "slug": "3245-ga-49-oglethorpe",
@@ -654,7 +591,7 @@
   },
   {
     "slug": "330-carillon-ln-macon",
-    "status": "rental",
+    "status": "rented",
     "type": "house",
     "address": "330 Carillon Lane",
     "city": "Macon",
@@ -691,8 +628,7 @@
       "/listings/carillon/21.jpg",
       "/listings/carillon/22.jpg"
     ],
-    "summary": "For rent: 4 bedroom, 3.5 bath home in the Providence (Carillon) neighborhood of North Macon, built in 2009 with about 2,265 sq ft. Hardwood floors, a stone fireplace, and an open kitchen with granite counters, an island and stainless appliances. Brick patio with a pergola and an attached garage. $2,650/month, $2,650 deposit, available now, 12-month lease preferred. Pet friendly ($300 one-time, non-refundable pet fee). Service animal: fee waived. Emotional support animal: $150 with a letter from a mental health professional explaining why it is needed. Please apply online before scheduling a showing; showings are scheduled after your application is submitted. Apply online or call Maria.",
-    "summaryEs": "En renta: casa de 4 recámaras y 3.5 baños en el vecindario Providence (Carillon) en el norte de Macon, construida en 2009 con unos 2,265 pies². Pisos de madera, chimenea de piedra y cocina abierta con granito, isla y electrodomésticos de acero inoxidable. Patio de ladrillo con pérgola y garaje. $2,650 al mes, depósito de $2,650, disponible ahora, contrato de 12 meses preferido. Se aceptan mascotas (cuota única de $300, no reembolsable). Animal de servicio: sin cuota. Animal de apoyo emocional: $150 con una carta de un profesional de salud mental que explique por qué lo necesita. Por favor, solicite en línea antes de programar una visita; las visitas se programan después de recibir su solicitud. Solicite en línea o llame a Maria.",
-    "applyUrl": "https://tenant.rentredi.com/getStarted/application/MOQ352"
+    "summary": "Rented! 4 bedroom, 3.5 bath home in the Providence (Carillon) neighborhood of North Macon. Looking for a rental, or want us to manage yours? Call Maria.",
+    "summaryEs": "¡Rentada! Casa de 4 recámaras y 3.5 baños en el vecindario Providence (Carillon) en el norte de Macon. ¿Busca casa para rentar, o quiere que administremos su propiedad? Llame a Maria."
   }
 ]
