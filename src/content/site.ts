@@ -28,7 +28,7 @@ export const site = {
   mapUrl:
     "https://www.google.com/maps?q=168+Orange+St,+Macon,+GA+31201",
   // Direct "Write a review" link from the Google Business Profile.
-  googleReviewUrl: "https://g.page/r/CYHmgn5XG-VQECE/review",
+  googleReviewUrl: "https://g.page/r/CYA6XUh3MxA7EBM/review",
   mapEmbed:
     "https://maps.google.com/maps?q=168%20Orange%20St%2C%20Macon%2C%20GA%2031201&z=15&output=embed",
   areas: [
