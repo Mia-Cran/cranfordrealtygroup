@@ -175,6 +175,20 @@ export const pages = {
       ...siteKeywords,
     ],
   },
+  propertyManagement: {
+    title: "Property Management in Macon, GA | Cranford Realty Group",
+    description:
+      "Local, bilingual property management in Macon and Middle Georgia. 10% of monthly rent, no leasing fee, free rental estimate at your property. Call Maria at (478) 737-4973.",
+    path: "/property-management",
+    keywords: [
+      "property management Macon GA",
+      "property manager Warner Robins",
+      "rental management Middle Georgia",
+      "landlord help Macon",
+      "bilingual property management Georgia",
+      ...siteKeywords,
+    ],
+  },
   areas: {
     title: "Areas We Serve in Middle Georgia | Cranford Realty Group",
     description:

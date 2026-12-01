@@ -37,6 +37,12 @@ export function RentalsPage() {
               {t.rentals.landlordCta}
             </a>
             <a
+              href="/property-management"
+              className="inline-flex rounded-full border border-gold px-6 py-3 text-sm font-semibold text-gold"
+            >
+              {locale === "es" ? "Precios y preguntas" : "Pricing & FAQ"}
+            </a>
+            <a
               href={site.rentalsPhone.href}
               className="inline-flex rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white"
             >

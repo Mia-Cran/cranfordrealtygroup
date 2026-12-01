@@ -13,6 +13,7 @@ const staticRoutes: {
   { path: "/mortgage-calculator", priority: 0.8, changeFrequency: "monthly" },
   { path: "/listings", priority: 0.95, changeFrequency: "daily" },
   { path: "/rentals", priority: 0.9, changeFrequency: "weekly" },
+  { path: "/property-management", priority: 0.9, changeFrequency: "monthly" },
   { path: "/areas", priority: 0.85, changeFrequency: "monthly" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.85, changeFrequency: "monthly" },
