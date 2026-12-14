@@ -31,7 +31,7 @@ export const WORSHAM_LISTING: Listing = {
   zip: "31206",
   price: 115000,
   image: "/listings/worsham/01.jpg",
-  photos: photos("worsham", 24),
+  photos: photos("worsham", 31),
   agents: ["Bertha Cranford", "Mayra Dominy", "Maria Cranford"],
   summary:
     "Freshly renovated home in Macon with a covered front porch, new flooring, a bright kitchen with white cabinets, updated bathrooms, a rear deck, and a large back yard. Call Bertha, Mayra, or Maria to see it.",
