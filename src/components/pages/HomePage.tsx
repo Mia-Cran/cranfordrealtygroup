@@ -25,6 +25,7 @@ export function HomePage() {
   const router = useRouter();
   const listings = useListings();
   const featured = listings.filter(showOnHomesPage).sort(soldLast);
+  const featuredHome = listings.find((l) => l.slug === "102-rivoli-oaks-circle-macon" && l.status === "active");
   const cities = [...site.areas, ...site.areas];
 
   function onSearch(event: FormEvent<HTMLFormElement>) {
@@ -46,6 +47,48 @@ export function HomePage() {
   return (
     <div>
       <HomesSlideshow listings={featured} fullBleed />
+
+      {featuredHome ? (
+        <section className="bg-cream py-14">
+          <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 md:grid-cols-2">
+            <Image
+              src="/flyers/rivoli-oaks-featured.png"
+              alt="102 Rivoli Oaks Circle, Macon GA - still available, $250,000"
+              width={1080}
+              height={1080}
+              className="w-full rounded-3xl shadow-xl"
+            />
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold">
+                {locale === "es" ? "Casa destacada" : "Featured Home"}
+              </p>
+              <h2 className="mt-3 font-serif text-4xl text-navy sm:text-5xl">
+                102 Rivoli Oaks Circle
+              </h2>
+              <p className="mt-3 text-ink-muted">
+                {locale === "es"
+                  ? "3 recámaras · 2.5 baños · 2,233 pies² · solárium y jacuzzi · $250,000"
+                  : "3 bed · 2.5 bath · 2,233 sq ft · sunroom & hot tub · $250,000"}
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href={featuredHome.flexUrl || `/listings/${featuredHome.slug}`}
+                  {...(featuredHome.flexUrl ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="gold-glow rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-navy transition hover:bg-gold-light"
+                >
+                  {locale === "es" ? "Ver todas las fotos" : "See all the photos"}
+                </a>
+                <a
+                  href={site.listingsPhone.href}
+                  className="rounded-full border border-navy/30 px-7 py-3.5 text-sm font-semibold text-navy transition hover:bg-navy hover:text-white"
+                >
+                  {locale === "es" ? "Llámenos" : "Call us"}
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <div className="overflow-hidden border-y border-navy/10 bg-navy py-3 text-gold">
         <div className="marquee-track flex w-max gap-10 text-xs font-semibold uppercase tracking-[0.28em]">
