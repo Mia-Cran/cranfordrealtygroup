@@ -10,6 +10,7 @@ import {
   applyHuntingtonListing,
   applyNewListingsNov2026,
   applyOglethorpeListing,
+  applyFlexLinksDec24,
 } from "@/content/newListingsNov2026";
 import { applyCarillonRented, applyInglesideUnderContract } from "@/content/dec2026Updates";
 import { applyDec2026NewListings } from "@/content/dec2026Listings";
@@ -60,6 +61,7 @@ const MIGRATIONS: { path: string; apply: (current: Listing[]) => Listing[] }[] =
   { path: "content/migrations/2026-12-carillon-rented.json", apply: applyCarillonRented },
   { path: "content/migrations/2026-12-ingleside-under-contract.json", apply: applyInglesideUnderContract },
   { path: "content/migrations/2026-12-williamson-worsham.json", apply: applyDec2026NewListings },
+  { path: "content/migrations/2026-12-24-flex-links.json", apply: applyFlexLinksDec24 },
 ];
 
 /** One-time updates applied to the saved (Blob) listings, so later admin edits/removals stick. */

@@ -139,10 +139,23 @@ export function applyCarillonForRent(current: Listing[]): Listing[] {
           price: 2650,
           applyUrl: "https://tenant.rentredi.com/getStarted/application/MOQ352",
           summary:
-            "For rent: 4 bedroom, 3.5 bath home in the Providence (Carillon) neighborhood of North Macon, built in 2009 with about 2,265 sq ft. Hardwood floors, a stone fireplace, and an open kitchen with granite counters, an island and stainless appliances. Brick patio with a pergola and an attached garage. $2,650/month, $2,650 deposit, available now, 12-month lease preferred. Pet friendly ($300 one-time, non-refundable pet fee). Service animal: fee waived. Emotional support animal: $150 with a letter from a mental health professional explaining why it is needed. Please apply online before scheduling a showing; showings are scheduled after your application is submitted. Apply online or call Maria.",
+            "For rent: 4 bedroom, 3.5 bath home in the Providence (Carillon) neighborhood of North Macon, built in 2009 with about 2,265 sq ft. Hardwood floors, a stone fireplace, and an open kitchen with granite counters, an island and stainless appliances. Brick patio with a pergola and an attached garage. $2,650/month, $2,650 deposit, available now, 12-month lease preferred. Pet friendly ($300 one-time, non-refundable pet fee). Service animal: fee waived. Emotional support animal: $150 with a letter from a mental health professional explaining why it is needed. Please apply online before scheduling a showing; showings are scheduled after your application is submitted. Apply online with RentRedi unit code MOQ-352, or call Maria.",
           summaryEs:
-            "En renta: casa de 4 recámaras y 3.5 baños en el vecindario Providence (Carillon) en el norte de Macon, construida en 2009 con unos 2,265 pies². Pisos de madera, chimenea de piedra y cocina abierta con granito, isla y electrodomésticos de acero inoxidable. Patio de ladrillo con pérgola y garaje. $2,650 al mes, depósito de $2,650, disponible ahora, contrato de 12 meses preferido. Se aceptan mascotas (cuota única de $300, no reembolsable). Animal de servicio: sin cuota. Animal de apoyo emocional: $150 con una carta de un profesional de salud mental que explique por qué lo necesita. Por favor, solicite en línea antes de programar una visita; las visitas se programan después de recibir su solicitud. Solicite en línea o llame a Maria.",
+            "En renta: casa de 4 recámaras y 3.5 baños en el vecindario Providence (Carillon) en el norte de Macon, construida en 2009 con unos 2,265 pies². Pisos de madera, chimenea de piedra y cocina abierta con granito, isla y electrodomésticos de acero inoxidable. Patio de ladrillo con pérgola y garaje. $2,650 al mes, depósito de $2,650, disponible ahora, contrato de 12 meses preferido. Se aceptan mascotas (cuota única de $300, no reembolsable). Animal de servicio: sin cuota. Animal de apoyo emocional: $150 con una carta de un profesional de salud mental que explique por qué lo necesita. Por favor, solicite en línea antes de programar una visita; las visitas se programan después de recibir su solicitud. Solicite en línea con el código de unidad MOQ-352, o llame a Maria.",
         }
       : listing,
+  );
+}
+
+/** Dec 24, 2026: Flex MLS share links for Rivoli Oaks and Oglethorpe. */
+export function applyFlexLinksDec24(current: Listing[]): Listing[] {
+  const links: Record<string, string> = {
+    "102-rivoli-oaks-circle-macon":
+      "https://www.flexmls.com/share/EyThm/102-Rivoli-Oaks-Circle-Macon-GA-31210",
+    "3245-ga-49-oglethorpe":
+      "https://www.flexmls.com/share/EyTkJ/3245-GA-49-Oglethorpe-GA-31068",
+  };
+  return current.map((listing) =>
+    links[listing.slug] ? { ...listing, flexUrl: links[listing.slug] } : listing,
   );
 }
