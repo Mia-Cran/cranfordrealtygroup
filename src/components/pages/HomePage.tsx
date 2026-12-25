@@ -11,6 +11,7 @@ import { site } from "@/content/site";
 import { useListings } from "@/lib/useListings";
 import { showOnHomesPage, soldLast } from "@/content/listings";
 
+const RIVOLI_FLEX_URL = "https://www.flexmls.com/share/EyThm/102-Rivoli-Oaks-Circle-Macon-GA-31210";
 const heroImage = "/hero-georgia.jpg";
 
 const pathImages = {
@@ -72,8 +73,8 @@ export function HomePage() {
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
-                  href={featuredHome.flexUrl || `/listings/${featuredHome.slug}`}
-                  {...(featuredHome.flexUrl ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  href={featuredHome.flexUrl || RIVOLI_FLEX_URL || `/listings/${featuredHome.slug}`}
+                  {...(featuredHome.flexUrl || RIVOLI_FLEX_URL ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="gold-glow rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-navy transition hover:bg-gold-light"
                 >
                   {locale === "es" ? "Ver todas las fotos" : "See all the photos"}
