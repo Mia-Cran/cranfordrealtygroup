@@ -62,6 +62,7 @@ const MIGRATIONS: { path: string; apply: (current: Listing[]) => Listing[] }[] =
   { path: "content/migrations/2026-12-ingleside-under-contract.json", apply: applyInglesideUnderContract },
   { path: "content/migrations/2026-12-williamson-worsham.json", apply: applyDec2026NewListings },
   { path: "content/migrations/2026-12-24-flex-links.json", apply: applyFlexLinksDec24 },
+  { path: "content/migrations/2026-12-28-williamson-worsham-readd.json", apply: applyDec2026NewListings },
 ];
 
 /** One-time updates applied to the saved (Blob) listings, so later admin edits/removals stick. */
