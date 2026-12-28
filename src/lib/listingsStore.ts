@@ -87,13 +87,18 @@ async function applyMigrations(current: Listing[]): Promise<Listing[]> {
   return next;
 }
 
+/** Safety net: make sure these listings always show, even if saving the one-time updates fails. */
+function withRequiredListings(listings: Listing[]): Listing[] {
+  return applyFlexLinksDec24(applyDec2026NewListings(listings));
+}
+
 export async function loadListings(): Promise<Listing[]> {
   const current = await loadSavedListings();
-  if (!blobEnabled()) return current;
+  if (!blobEnabled()) return withRequiredListings(current);
   try {
-    return await applyMigrations(current);
+    return withRequiredListings(await applyMigrations(current));
   } catch {
-    return current;
+    return withRequiredListings(current);
   }
 }
 
